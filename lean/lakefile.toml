@@ -1,0 +1,12 @@
+name = "odd_greedy_finite_words"
+version = "0.1.0"
+defaultTargets = ["OddLift"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "OddLift"
+roots = ["Lifting", "Return", "Greedy"]

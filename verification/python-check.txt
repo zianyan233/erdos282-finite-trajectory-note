@@ -1,0 +1,8 @@
+A,C= 43 26 M= 559 roots= [59, 241, 317, 499]
+ rounds 1 classes 4 minimum initial denominator 15273
+ rounds 2 classes 16 minimum initial denominator 3620823
+ rounds 3 classes 64 minimum initial denominator 1883554593
+ 5 rounds exact fraction (initial denominator, final denominator bit count) (1310006159826687, 45040)
+ 5 rounds exact fraction (initial denominator, final denominator bit count) (15392473263140829, 48680)
+ 5 rounds exact fraction (initial denominator, final denominator bit count) (99887275883025681, 51442)
+ 50-round finite residue transport successful; no infinite orbit inferred.

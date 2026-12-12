@@ -1,0 +1,17 @@
+Clean build of the three local modules (prebuilt Mathlib dependencies).
+Lean 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Mathlib v4.33.1, commit 0df444a360eaa60ab8c11dca51a86af692955474
+All nine dependency revisions matched lake-manifest.json.
+Command in lean/: timeout 1800 lake build --no-ansi
+Exit code: 0
+
+ℹ [843/846] Built Lifting (1.7s)
+info: Lifting.lean:82:0: 'OddLift.cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Lifting.lean:121:0: 'OddLift.distinct_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [844/846] Built Return (1.7s)
+info: Return.lean:74:0: 'OddLift.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Return.lean:75:0: 'OddLift.no_periodic_codes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [845/846] Built Greedy (1.0s)
+info: Greedy.lean:130:0: 'OddLift.itinerary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Greedy.lean:131:0: 'OddLift.arbitrary_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (846 jobs).

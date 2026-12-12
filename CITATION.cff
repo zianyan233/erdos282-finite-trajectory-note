@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research note if you use the construction, proofs or code."
+type: software
+title: "Odd greedy fractions: arbitrarily long 43 ↔ 26 prefixes"
+authors:
+  - family-names: "Wang"
+    given-names: "Yuanhongde"
+    orcid: "https://orcid.org/0009-0002-0915-1481"
+license: MIT
